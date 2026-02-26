@@ -1,0 +1,29 @@
+# .ignore convention to keep things tidy
+*.ignore
+*.ignore*
+# Ignore environment
+*.env
+# Quarto-generated files
+*.vdoc.py
+# MacOS-generated files
+*.DS_Store
+# Jupyter-generated files
+.ipynb_checkpoints
+.ipynb_checkpoints/*
+*/.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+# Pychache files
+__pycache__/
+*.pyc
+# Rendered output left inside src
+src/**.html
+src/**.tex
+src/**.pdf
+# Stray data files
+*.csv
+*.parquet
+*.xlsx
+*.xlsm
+*.xlsb
+*.cfg
+*.ini
