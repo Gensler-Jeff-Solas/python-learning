@@ -136,6 +136,7 @@ for component in cal.walk():
 
 # Now is when the magic happens. We built up our data so that we can automatically convert it to a pandas dataframe!
 df = pd.DataFrame(events)
+df.head()
 ```
 
 ### Clean up our Dataframe
@@ -167,14 +168,14 @@ df.loc[df["is_all_day"]].head()
 ```
 ---
 ```python
-# Convert start/end to pandas datetime where possible
-df["start_dt"] = pd.to_datetime(df["start"], errors="coerce")
-df["end_dt"] = pd.to_datetime(df["end"], errors="coerce")
+# Convert start/end to pandas datetime
 
-#Let's add some new fields, too
+df["start"] =pd.to_datetime(df["start"], utc=True, errors="coerce")
+df["end"] = pd.to_datetime(df["end"], utc=True, errors="coerce")
+
 # Duration in minutes (NaN if missing end)
-df["duration_minutes"] = (df["end_dt"] - df["start_dt"]).dt.total_seconds() / 60
-df.head()
+df["duration_minutes"] = (df["end"] - df["start"]).dt.total_seconds() / 60
+df[["summary","start","end","duration_minutes","is_all_day"]].head()
 ```
 
 ### Basic Sanity Check
