@@ -40,7 +40,8 @@ To do that, let's first export our calendar from Outlook...
 ## Loading and inspecting the Calendar
 
 ### Install dependencies
-First we run the following bit of code, and then we need to restart our Jupyter kernel
+First we run the following bit of code, and then we need to restart our Jupyter kernel.
+To run this code, click the copy button here, then paste it into your notebook cell and press Shift + Enter (or click the play button)
 ```python
 # The % is a "magic" command that lets you do more from your jupyter notebook
 # In this case, we're invoking the "pip" CLI tool, which will help us install what we need
@@ -191,7 +192,7 @@ Possible issues:
 
 ***
 
-#Let's Analyze!
+# Let's Analyze!
 
 ### Filter to one work week
 
