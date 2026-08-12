@@ -1,7 +1,7 @@
 [![Code style: black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)
 
 # Before we Begin
-To ensure everyone is able to follow along, we'll be working from a [Gensler Worskpace](https://workspace.gensler.com/howtoavd.html).
+To ensure everyone is able to follow along, we'll be working from a [Gensler Workspace](https://workspace.gensler.com/howtoavd.html).
 Once you're in your Workspace of choice (for me, WEST Designer)
 
 # Let's learn Python!
